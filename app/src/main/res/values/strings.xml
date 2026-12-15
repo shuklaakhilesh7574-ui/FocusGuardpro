@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusGuard Pro</string>
+    <string name="accessibility_service_label">FocusGuard Pro App Lock</string>
+    <string name="accessibility_service_desc">Monitors foreground apps to enforce your daily app timers and prevents unauthorized uninstall or force-stop.</string>
+    <string name="device_admin_desc">Prevents anyone from uninstalling FocusGuard Pro without your Master PIN.</string>
+</resources>
