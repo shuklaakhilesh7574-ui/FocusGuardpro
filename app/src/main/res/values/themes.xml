@@ -11,6 +11,6 @@
 
     <style name="Theme.FocusGuardPro.Lock" parent="Theme.FocusGuardPro">
         <item name="android:windowFullscreen">true</item>
-        <item name="android.windowShowWallpaper">false</item>
+        <item name="android:windowShowWallpaper">false</item>
     </style>
 </resources>
