@@ -46,8 +46,7 @@ class LockScreenActivity : AppCompatActivity() {
                 binding.tvLockTitle.text = "$appName Locked"
                 val limit = prefs.getAppLimitMinutes(targetPackage)
                 val used = UsageTracker.formatDuration(UsageTracker.getTodayUsageSeconds(this, targetPackage))
-                binding.tvLockSubtitle.text = "Used $used of your ${limit}m daily limit.
-Only the Owner can unlock this app."
+                binding.tvLockSubtitle.text = "Used $used of your ${limit}m daily limit.Only the Owner can unlock this app."
             } catch (_: Exception) {
                 binding.tvLockTitle.text = "App Locked"
             }
