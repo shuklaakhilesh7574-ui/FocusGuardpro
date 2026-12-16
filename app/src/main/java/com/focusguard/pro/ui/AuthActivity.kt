@@ -24,8 +24,7 @@ class AuthActivity : AppCompatActivity() {
         if (isSetupMode) {
             binding.tvAuthTitle.text = "Create Owner Master PIN"
             binding.tvAuthSubtitle.text =
-                "Set a secret 4-6 digit PIN.
-Only you can unlock or remove timers after time ends."
+                "Set a secret 4-6 digit PIN.Only you can unlock or remove timers after time ends."
             binding.tilConfirmPin.visibility = View.VISIBLE
             binding.btnAuthSubmit.text = "Save PIN & Continue"
         } else {
